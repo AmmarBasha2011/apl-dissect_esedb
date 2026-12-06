@@ -1,0 +1,116 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري",
+   "path": "dissect.esedb.btree.BTree"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_التالي",
+   "path": "dissect.esedb.btree.BTree.next"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_التالي_باج",
+   "path": "dissect.esedb.btree.BTree.next_page"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_بريف",
+   "path": "dissect.esedb.btree.BTree.prev"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_بريف_باج",
+   "path": "dissect.esedb.btree.BTree.prev_page"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_ريسيت",
+   "path": "dissect.esedb.btree.BTree.reset"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_سيرتش",
+   "path": "dissect.esedb.btree.BTree.search"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_B_تري_نود",
+   "path": "dissect.esedb.btree.BTree.node"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_جد_نود",
+   "path": "dissect.esedb.btree.find_node"
+  },
+  {
+   "name": "ديسيكت_يسيدب_بتري_TYPE_تشيكينج",
+   "path": "dissect.esedb.btree.TYPE_CHECKING"
+  }
+ ],
+ "words_after": 634,
+ "funcs": 439,
+ "consts": 195,
+ "import_modules": [
+  "dissect",
+  "dissect.cstruct.bitbuffer",
+  "dissect.cstruct.compiler",
+  "dissect.cstruct.cstruct",
+  "dissect.cstruct.exceptions",
+  "dissect.cstruct.expression",
+  "dissect.cstruct.parser",
+  "dissect.cstruct.tools.stubgen",
+  "dissect.cstruct.types.base",
+  "dissect.cstruct.types.char",
+  "dissect.cstruct.types.enum",
+  "dissect.cstruct.types.flag",
+  "dissect.cstruct.types.int",
+  "dissect.cstruct.types.leb128",
+  "dissect.cstruct.types.packed",
+  "dissect.cstruct.types.pointer",
+  "dissect.cstruct.types.structure",
+  "dissect.cstruct.types.void",
+  "dissect.cstruct.types.wchar",
+  "dissect.cstruct.utils",
+  "dissect.esedb.c_esedb",
+  "dissect.esedb.compression",
+  "dissect.esedb.cursor",
+  "dissect.esedb.esedb",
+  "dissect.esedb.exceptions",
+  "dissect.esedb.index",
+  "dissect.esedb.lcmapstring",
+  "dissect.esedb.page",
+  "dissect.esedb.record",
+  "dissect.esedb.table",
+  "dissect.esedb.tools.sru",
+  "dissect.esedb.tools.ual",
+  "dissect.ntfs",
+  "dissect.ntfs.attr",
+  "dissect.ntfs.c_ntfs",
+  "dissect.ntfs.exceptions",
+  "dissect.ntfs.index",
+  "dissect.ntfs.mft",
+  "dissect.ntfs.ntfs",
+  "dissect.ntfs.secure",
+  "dissect.ntfs.stream",
+  "dissect.ntfs.usnjrnl",
+  "dissect.ntfs.util",
+  "dissect.util.compression.lz4",
+  "dissect.util.compression.lzbitmap",
+  "dissect.util.compression.lzfse",
+  "dissect.util.compression.lznt1",
+  "dissect.util.compression.lzo",
+  "dissect.util.compression.lzvn",
+  "dissect.util.compression.lzxpress",
+  "dissect.util.compression.lzxpress_huffman",
+  "dissect.util.compression.sevenbit",
+  "dissect.util.compression.snappy",
+  "dissect.util.compression.xz",
+  "dissect.util.cpio",
+  "dissect.util.encoding.surrogateescape",
+  "dissect.util.exceptions",
+  "dissect.util.hash.crc32",
+  "dissect.util.hash.crc32c",
+  "dissect.util.hash.jenkins",
+  "dissect.util.ldap",
+  "dissect.util.plist",
+  "dissect.util.sid",
+  "dissect.util.stream",
+  "dissect.util.tools.dump_nskeyedarchiver",
+  "dissect.util.ts",
+  "dissect.util.xmemoryview"
+ ]
+}
