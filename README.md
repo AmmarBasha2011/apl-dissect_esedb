@@ -24,7 +24,7 @@ pip install dissect.esedb
 
 ## الكلمات اللي بتضيفها
 
-**644 عنصراً عربياً** (الدوال: 448، الثوابت: 196).
+**634 عنصراً عربياً** (الدوال: 439، الثوابت: 195).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -381,15 +381,6 @@ pip install dissect.esedb
 | `ديسيكت_يسيدب_باج_تاج` | `dissect.esedb.page.Tag` | دالة |
 | `ديسيكت_يسيدب_باج_ليف_نود` | `dissect.esedb.page.LeafNode` | دالة |
 | `ديسيكت_يسيدب_باج_نود` | `dissect.esedb.page.Node` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري` | `dissect.esedb.btree.BTree` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_التالي` | `dissect.esedb.btree.BTree.next` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_التالي_باج` | `dissect.esedb.btree.BTree.next_page` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_بريف` | `dissect.esedb.btree.BTree.prev` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_بريف_باج` | `dissect.esedb.btree.BTree.prev_page` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_ريسيت` | `dissect.esedb.btree.BTree.reset` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_سيرتش` | `dissect.esedb.btree.BTree.search` | دالة |
-| `ديسيكت_يسيدب_بتري_B_تري_نود` | `dissect.esedb.btree.BTree.node` | دالة |
-| `ديسيكت_يسيدب_بتري_جد_نود` | `dissect.esedb.btree.find_node` | دالة |
 | `ديسيكت_يسيدب_تابل_تابل` | `dissect.esedb.table.Table` | دالة |
 | `ديسيكت_يسيدب_تابل_تابل_جد_فهرس` | `dissect.esedb.table.Table.find_index` | دالة |
 | `ديسيكت_يسيدب_تابل_تابل_جلب_لونج_قيمة` | `dissect.esedb.table.Table.get_long_value` | دالة |
@@ -609,7 +600,6 @@ pip install dissect.esedb
 | `ديسيكت_وتيل_كومبريسيون_لزنت_1_سيجناتور_MASK` | `dissect.util.compression.lznt1.SIGNATURE_MASK` | ثابت |
 | `ديسيكت_وتيل_كومبريسيون_لزنت_1_كومبريسيد_MASK` | `dissect.util.compression.lznt1.COMPRESSED_MASK` | ثابت |
 | `ديسيكت_يسيدب_باج_TYPE_تشيكينج` | `dissect.esedb.page.TYPE_CHECKING` | ثابت |
-| `ديسيكت_يسيدب_بتري_TYPE_تشيكينج` | `dissect.esedb.btree.TYPE_CHECKING` | ثابت |
 | `ديسيكت_يسيدب_تابل_TYPE_تشيكينج` | `dissect.esedb.table.TYPE_CHECKING` | ثابت |
 | `ديسيكت_يسيدب_تولس_سرو_TYPE_تشيكينج` | `dissect.esedb.tools.sru.TYPE_CHECKING` | ثابت |
 | `ديسيكت_يسيدب_ريكورد_TYPE_تشيكينج` | `dissect.esedb.record.TYPE_CHECKING` | ثابت |
