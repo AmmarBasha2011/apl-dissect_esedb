@@ -362,15 +362,6 @@ DISSECT_ESEDB_FUNCS = {
     "ديسيكت_يسيدب_باج_تاج": "dissect.esedb.page.Tag",
     "ديسيكت_يسيدب_باج_ليف_نود": "dissect.esedb.page.LeafNode",
     "ديسيكت_يسيدب_باج_نود": "dissect.esedb.page.Node",
-    "ديسيكت_يسيدب_بتري_B_تري": "dissect.esedb.btree.BTree",
-    "ديسيكت_يسيدب_بتري_B_تري_التالي": "dissect.esedb.btree.BTree.next",
-    "ديسيكت_يسيدب_بتري_B_تري_التالي_باج": "dissect.esedb.btree.BTree.next_page",
-    "ديسيكت_يسيدب_بتري_B_تري_بريف": "dissect.esedb.btree.BTree.prev",
-    "ديسيكت_يسيدب_بتري_B_تري_بريف_باج": "dissect.esedb.btree.BTree.prev_page",
-    "ديسيكت_يسيدب_بتري_B_تري_ريسيت": "dissect.esedb.btree.BTree.reset",
-    "ديسيكت_يسيدب_بتري_B_تري_سيرتش": "dissect.esedb.btree.BTree.search",
-    "ديسيكت_يسيدب_بتري_B_تري_نود": "dissect.esedb.btree.BTree.node",
-    "ديسيكت_يسيدب_بتري_جد_نود": "dissect.esedb.btree.find_node",
     "ديسيكت_يسيدب_تابل_تابل": "dissect.esedb.table.Table",
     "ديسيكت_يسيدب_تابل_تابل_جد_فهرس": "dissect.esedb.table.Table.find_index",
     "ديسيكت_يسيدب_تابل_تابل_جلب_لونج_قيمة": "dissect.esedb.table.Table.get_long_value",
@@ -593,7 +584,6 @@ DISSECT_ESEDB_CONSTS = {
     "ديسيكت_وتيل_كومبريسيون_لزنت_1_سيجناتور_MASK": "dissect.util.compression.lznt1.SIGNATURE_MASK",
     "ديسيكت_وتيل_كومبريسيون_لزنت_1_كومبريسيد_MASK": "dissect.util.compression.lznt1.COMPRESSED_MASK",
     "ديسيكت_يسيدب_باج_TYPE_تشيكينج": "dissect.esedb.page.TYPE_CHECKING",
-    "ديسيكت_يسيدب_بتري_TYPE_تشيكينج": "dissect.esedb.btree.TYPE_CHECKING",
     "ديسيكت_يسيدب_تابل_TYPE_تشيكينج": "dissect.esedb.table.TYPE_CHECKING",
     "ديسيكت_يسيدب_تولس_سرو_TYPE_تشيكينج": "dissect.esedb.tools.sru.TYPE_CHECKING",
     "ديسيكت_يسيدب_ريكورد_TYPE_تشيكينج": "dissect.esedb.record.TYPE_CHECKING",
@@ -658,7 +648,7 @@ DISSECT_ESEDB_CONSTS = {
     "ديسيكت_يسيدب_يسيدب_TYPE_تشيكينج": "dissect.esedb.esedb.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['dissect', 'dissect.cstruct.bitbuffer', 'dissect.cstruct.compiler', 'dissect.cstruct.cstruct', 'dissect.cstruct.exceptions', 'dissect.cstruct.expression', 'dissect.cstruct.parser', 'dissect.cstruct.tools.stubgen', 'dissect.cstruct.types.base', 'dissect.cstruct.types.char', 'dissect.cstruct.types.enum', 'dissect.cstruct.types.flag', 'dissect.cstruct.types.int', 'dissect.cstruct.types.leb128', 'dissect.cstruct.types.packed', 'dissect.cstruct.types.pointer', 'dissect.cstruct.types.structure', 'dissect.cstruct.types.void', 'dissect.cstruct.types.wchar', 'dissect.cstruct.utils', 'dissect.esedb.btree', 'dissect.esedb.c_esedb', 'dissect.esedb.compression', 'dissect.esedb.cursor', 'dissect.esedb.esedb', 'dissect.esedb.exceptions', 'dissect.esedb.index', 'dissect.esedb.lcmapstring', 'dissect.esedb.page', 'dissect.esedb.record', 'dissect.esedb.table', 'dissect.esedb.tools.sru', 'dissect.esedb.tools.ual', 'dissect.ntfs', 'dissect.ntfs.attr', 'dissect.ntfs.c_ntfs', 'dissect.ntfs.exceptions', 'dissect.ntfs.index', 'dissect.ntfs.mft', 'dissect.ntfs.ntfs', 'dissect.ntfs.secure', 'dissect.ntfs.stream', 'dissect.ntfs.usnjrnl', 'dissect.ntfs.util', 'dissect.util.compression.lz4', 'dissect.util.compression.lzbitmap', 'dissect.util.compression.lzfse', 'dissect.util.compression.lznt1', 'dissect.util.compression.lzo', 'dissect.util.compression.lzvn', 'dissect.util.compression.lzxpress', 'dissect.util.compression.lzxpress_huffman', 'dissect.util.compression.sevenbit', 'dissect.util.compression.snappy', 'dissect.util.compression.xz', 'dissect.util.cpio', 'dissect.util.encoding.surrogateescape', 'dissect.util.exceptions', 'dissect.util.hash.crc32', 'dissect.util.hash.crc32c', 'dissect.util.hash.jenkins', 'dissect.util.ldap', 'dissect.util.plist', 'dissect.util.sid', 'dissect.util.stream', 'dissect.util.tools.dump_nskeyedarchiver', 'dissect.util.ts', 'dissect.util.xmemoryview']
+IMPORT_MODULES = ["dissect", "dissect.cstruct.bitbuffer", "dissect.cstruct.compiler", "dissect.cstruct.cstruct", "dissect.cstruct.exceptions", "dissect.cstruct.expression", "dissect.cstruct.parser", "dissect.cstruct.tools.stubgen", "dissect.cstruct.types.base", "dissect.cstruct.types.char", "dissect.cstruct.types.enum", "dissect.cstruct.types.flag", "dissect.cstruct.types.int", "dissect.cstruct.types.leb128", "dissect.cstruct.types.packed", "dissect.cstruct.types.pointer", "dissect.cstruct.types.structure", "dissect.cstruct.types.void", "dissect.cstruct.types.wchar", "dissect.cstruct.utils", "dissect.esedb.c_esedb", "dissect.esedb.compression", "dissect.esedb.cursor", "dissect.esedb.esedb", "dissect.esedb.exceptions", "dissect.esedb.index", "dissect.esedb.lcmapstring", "dissect.esedb.page", "dissect.esedb.record", "dissect.esedb.table", "dissect.esedb.tools.sru", "dissect.esedb.tools.ual", "dissect.ntfs", "dissect.ntfs.attr", "dissect.ntfs.c_ntfs", "dissect.ntfs.exceptions", "dissect.ntfs.index", "dissect.ntfs.mft", "dissect.ntfs.ntfs", "dissect.ntfs.secure", "dissect.ntfs.stream", "dissect.ntfs.usnjrnl", "dissect.ntfs.util", "dissect.util.compression.lz4", "dissect.util.compression.lzbitmap", "dissect.util.compression.lzfse", "dissect.util.compression.lznt1", "dissect.util.compression.lzo", "dissect.util.compression.lzvn", "dissect.util.compression.lzxpress", "dissect.util.compression.lzxpress_huffman", "dissect.util.compression.sevenbit", "dissect.util.compression.snappy", "dissect.util.compression.xz", "dissect.util.cpio", "dissect.util.encoding.surrogateescape", "dissect.util.exceptions", "dissect.util.hash.crc32", "dissect.util.hash.crc32c", "dissect.util.hash.jenkins", "dissect.util.ldap", "dissect.util.plist", "dissect.util.sid", "dissect.util.stream", "dissect.util.tools.dump_nskeyedarchiver", "dissect.util.ts", "dissect.util.xmemoryview"]
 IMPORT_CHECK = r"(?<![\w.])(?:dissect)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
